@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visit West Virginia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="wv.css" />
+</head>
+<body>
+
+<!-- ══════════════════════════════════
+     DRAWER OVERLAY
+══════════════════════════════════ -->
+<div class="drawer-overlay" id="drawerOverlay"></div>
+
+<!-- ══════════════════════════════════
+     DRAWER
+══════════════════════════════════ -->
+<nav class="drawer" id="navDrawer" aria-label="Mobile navigation">
+  <button class="drawer-close" id="drawerClose" aria-label="Close menu">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+  </button>
+  <p class="drawer-eyebrow">Visit West Virginia</p>
+  <ul class="drawer-nav">
+    <li><a href="#intro">Introduction</a></li>
+    <li><a href="#culture">Culture</a></li>
+    <li><a href="#cuisine">Cuisine</a></li>
+    <li><a href="#folklore">Folklore</a></li>
+    <li><a href="#literature">Literature</a></li>
+    <li><a href="#totem">Cosmogony</a></li>
+  </ul>
+  <div class="drawer-divider"></div>
+  <p class="drawer-meta">
+    <strong>Appalachian Frontier</strong><br>
+    State since 1863 &mdash; Morgantown, WV
+  </p>
+</nav>
+
+<!-- ══════════════════════════════════
+     TOPBAR NAV
+══════════════════════════════════ -->
+<header class="nav" id="mainNav">
+  <a class="nav-logo" href="#">
+    <span class="nav-logo-icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 17l4-8 4 5 3-3 4 6"/>
+        <path d="M2 20h20"/>
+      </svg>
+    </span>
+    Visit West Virginia
+  </a>
+  <ul class="nav-links" aria-label="Main navigation">
+    <li><a href="#intro">Introduction</a></li>
+    <li><a href="#culture">Culture</a></li>
+    <li><a href="#cuisine">Cuisine</a></li>
+    <li><a href="#folklore">Folklore</a></li>
+    <li><a href="#literature">Literature</a></li>
+    <li><a href="#totem" class="nav-cta">Cosmogony</a></li>
+  </ul>
+  <button class="nav-ham" id="navHam" aria-label="Open menu" aria-expanded="false">
+    <span class="ham-line"></span>
+    <span class="ham-line"></span>
+    <span class="ham-line"></span>
+  </button>
+</header>
+
+<!-- ══════════════════════════════════
+     HERO — SLIDESHOW
+══════════════════════════════════ -->
+<section class="hero">
+  <!-- Slides: cambian cada 5 segundos -->
+  <div class="hero-slide" style="background-image: url('header1.png');"></div>
+  <div class="hero-slide" style="background-image: url('header2.png');"></div>
+  <div class="hero-slide" style="background-image: url('header3.png');"></div>
+
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <span class="hero-eyebrow">Appalachian Frontier</span>
+    <h1>Wild &amp;<br>Wonderful.</h1>
+    <p class="hero-sub">Long before 1863, a harsh frontier hidden deep in the Appalachian Mountains.</p>
+    <div class="hero-pills">
+      <span class="pill">Culture</span>
+      <span class="pill">Cuisine</span>
+      <span class="pill">Folklore</span>
+      <span class="pill">Literature</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     STATS BAR
+══════════════════════════════════ -->
+<div class="stats-bar">
+  <div class="stat-item">
+    <span class="stat-num">1863</span>
+    <span class="stat-label">Statehood</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-num">1700s</span>
+    <span class="stat-label">First Settlers</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-num">2</span>
+    <span class="stat-label">Major Rivers</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-num">3</span>
+    <span class="stat-label">Settler Origins</span>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════
+     INTRO
+══════════════════════════════════ -->
+<div id="intro" class="feature">
+  <div class="feature-text">
+    <p class="sec-eyebrow">Introduction</p>
+    <h2 class="sec-title">A Land Walled<br>by Mountains</h2>
+    <div class="sec-divider"></div>
+    <p class="sec-body">
+      Naturally isolated by the <strong>Blue Ridge Mountains</strong> to the east and the <strong>Ohio River</strong> to the west, with the Kanawha River cutting through its heart.
+    </p>
+    <p class="sec-body" style="margin-top:12px;">
+      Its isolation forged a completely unique, resilient identity among the people who survived its brutal winters and rugged terrain.
+    </p>
+  </div>
+  <div class="feature-img feature-img--map">
+    <img src="header3.png" alt="West Virginia landscape" class="feature-img__bg" />
+    <div class="map-float" id="mapFloat" role="button" tabindex="0" aria-label="Ver mapa completo">
+      <img src="map.png" alt="Illustrated map of West Virginia" />
+      <span class="map-float__hint">Tap to expand</span>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════
+     CULTURE
+══════════════════════════════════ -->
+<div id="culture" class="feature alt reverse">
+  <div class="feature-text">
+    <p class="sec-eyebrow">Cultural Fusion</p>
+    <h2 class="sec-title">Where Worlds<br>Collided</h2>
+    <div class="sec-divider"></div>
+    <div class="card-grid cols-2" style="gap:14px;">
+      <div class="culture-card">
+        <h3>Native Americans</h3>
+        <p>Home of the Mound Builders (Adena &amp; Hopewell) and hunting grounds for the Shawnee, Cherokee, and Mingo tribes.</p>
+        <span class="culture-tag">Pre-colonial</span>
+      </div>
+      <div class="culture-card">
+        <h3>European Pioneers</h3>
+        <p>Primarily Scots-Irish, German, and English immigrants arrived in the 1700s, blending Old World customs with Native survival skills.</p>
+        <span class="culture-tag">1700s</span>
+      </div>
+    </div>
+  </div>
+  <div class="feature-img">
+    <img src="header2.png" alt="West Virginia landscape" />
+  </div>
+</div>
+
+<!-- ══════════════════════════════════
+     CUISINE
+══════════════════════════════════ -->
+<section id="cuisine" class="section-block">
+  <div class="container">
+    <p class="sec-eyebrow">Cuisine</p>
+    <h2 class="sec-title">Hearty Appalachian Table</h2>
+    <p class="sec-body" style="margin-bottom:36px;">
+      Shaped by rural life, mining communities, and local ingredients. Hearty, simple, and designed for physically demanding work.
+    </p>
+    <div class="card-grid cols-3">
+      <div class="card">
+        <div class="card-img">
+          <img src="pepperonirooooll.png" alt="Pepperoni Roll" />
+        </div>
+        <div class="card-body">
+          <h4>Pepperoni Roll</h4>
+          <p>Soft bread filled with pepperoni, born as a coal miners' portable meal. The state's most iconic food.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-img">
+          <img src="rampdishes.png" alt="Ramp Dishes" />
+        </div>
+        <div class="card-body">
+          <h4>Ramp Dishes</h4>
+          <p>Wild spring onions with a strong flavor, used in eggs, soups, and fried dishes. Celebrated at spring festivals.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-img">
+          <img src="biscuitandgravy.png" alt="Biscuits and Gravy" />
+        </div>
+        <div class="card-body">
+          <h4>Biscuits &amp; Gravy</h4>
+          <p>Classic Southern breakfast: fluffy biscuits covered in thick sausage gravy.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-img">
+          <img src="frchickenandham.png" alt="Fried Chicken and Ham" />
+        </div>
+        <div class="card-body">
+          <h4>Fried Chicken &amp; Ham</h4>
+          <p>Crispy fried chicken and salt-cured country ham — Southern-influenced staples.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-img">
+          <img src="beansandcornbread.png" alt="Beans and Cornbread" />
+        </div>
+        <div class="card-body">
+          <h4>Beans &amp; Cornbread</h4>
+          <p>Slow-cooked beans served with cornbread — simple, traditional, deeply Appalachian.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-img">
+          <img src="applebutter.png" alt="Apple Butter" />
+        </div>
+        <div class="card-body">
+          <h4>Apple Butter</h4>
+          <p>Thick, spiced apple spread made by slow-cooking apples for hours. A beloved Appalachian dessert.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     FOLKLORE
+══════════════════════════════════ -->
+<div id="folklore" class="feature alt">
+  <div class="feature-text">
+    <p class="sec-eyebrow">Folklore</p>
+    <h2 class="sec-title">Myths &amp;<br>Legends</h2>
+    <div class="sec-divider"></div>
+    <div style="display:flex; flex-direction:column; gap:16px; margin-top:4px;">
+      <div class="legend-card">
+        <h3>The Thunderbird</h3>
+        <p>The Shawnee passed down tales of a powerful storm spirit and mystic creatures lurking in the deep currents of the Ohio River.</p>
+      </div>
+      <div class="legend-card">
+        <h3>John Henry</h3>
+        <p>An African American steel-driving man who raced a steam drill at Big Bend Tunnel in the 1870s. He won, but his heart gave out &mdash; the ultimate symbol of human resilience against the machine.</p>
+      </div>
+    </div>
+  </div>
+  <div class="feature-img">
+    <img src="thunderbird.png" alt="The Thunderbird legend" />
+  </div>
+</div>
+
+<!-- ══════════════════════════════════
+     LITERATURE
+══════════════════════════════════ -->
+<section id="literature" class="section-block">
+  <div class="container">
+    <p class="sec-eyebrow">Literature</p>
+    <h2 class="sec-title">Voices from the Mountains</h2>
+    <p class="sec-body" style="margin-bottom:36px;">
+      Appalachian literature focuses on rural life, poverty, mining, and the strength of ordinary people &mdash; realistic, sometimes dark, always deeply human.
+    </p>
+    <div class="card-grid cols-2">
+      <div class="author-card">
+        <div class="author-header">
+          <h3>Davis Grubb</h3>
+          <span>1919&ndash;1980 &middot; Moundsville, WV</span>
+        </div>
+        <div class="author-img">
+          <img src="Davis.png" alt="Davis Grubb" />
+        </div>
+        <div class="author-body">
+          <p>Best known for <em>The Night of the Hunter</em> (1953), a Southern Gothic masterpiece inspired by real-life serial killer Harry Powers. His villain, Preacher Harry Powell, became one of fiction's most terrifying figures.</p>
+          <p>Admired by <strong>Alfred Hitchcock</strong>, who adapted several short stories for television.</p>
+          <span class="work-tag">The Night of the Hunter</span>
+          <span class="work-tag">Fool's Parade</span>
+          <span class="work-tag">The Watchman</span>
+        </div>
+      </div>
+      <div class="author-card">
+        <div class="author-header">
+          <h3>Cynthia Rylant</h3>
+          <span>Children's &amp; YA &middot; West Virginia</span>
+        </div>
+        <div class="author-img">
+          <img src="Cynthia.png" alt="Cynthia Rylant" />
+        </div>
+        <div class="author-body">
+          <p>Acclaimed for capturing the beauty and simplicity of Appalachian mountain life. Her <em>Missing May</em> (1992) won the <strong>Newbery Medal</strong>, exploring grief and healing in rural WV.</p>
+          <p>Creator of beloved early-reader series <strong>Henry and Mudge</strong> and <strong>Mr. Putter &amp; Tabby</strong>.</p>
+          <span class="work-tag">Missing May &mdash; Newbery Medal</span>
+          <span class="work-tag">When I Was Young in the Mountains</span>
+          <span class="work-tag">A Fine White Dust</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     TOTEM / COSMOGONY
+══════════════════════════════════ -->
+<section id="totem" class="section-block">
+  <div class="container">
+    <div class="totem-banner">
+      <div>
+        <p class="sec-eyebrow" style="color:var(--purple-bg);">Religious Views</p>
+        <h2 class="sec-title">Cosmogony &amp; Totem</h2>
+        <div class="sec-divider" style="background:var(--purple-bg);"></div>
+        <p>The word <strong style="color:#fff;">totem</strong> derives from the Algonquian <em>odoodem</em> [o'tu:t&epsilon;m], meaning "(their) kinship group."</p>
+        <p>Totem pole carvings symbolize and commemorate <strong style="color:#fff;">ancestors, clan lineages, legends, and notable events</strong> &mdash; a living record carved in cedar.</p>
+        <p>Each figure tells a story passed down through generations, connecting the living to the spirit world.</p>
+      </div>
+      <div class="totem-img-wrap">
+        <img src="totems.png" alt="Totem poles at Thunderbird Park" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     FOOTER
+══════════════════════════════════ -->
+<footer>
+  <span class="footer-logo">Visit West Virginia</span>
+  <span class="footer-team">
+    <strong>Team:</strong> Ian &middot; Sof&iacute;a &middot; Alessandra &middot; Esteban &mdash; PREPA UVM
+  </span>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="mapLightbox" role="dialog" aria-modal="true" aria-label="Mapa de West Virginia">
+  <button class="lightbox__close" id="lightboxClose" aria-label="Cerrar">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+  </button>
+  <div class="lightbox__img-wrap">
+    <img src="map.png" alt="Illustrated map of West Virginia" />
+  </div>
+</div>
+
+<script src="wv.js"></script>
+</body>
+</html>
